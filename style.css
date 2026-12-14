@@ -1,0 +1,37 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+html{
+    font-size: 16px;
+}
+
+#header{
+    height: 12vh;
+    width: 100%;
+    background-color: #000000;
+}
+
+#header-image{
+    height: 68px;
+    width: 68px;
+    display: inline-block;
+}
+
+#header-image>img{
+    height: 100%;
+    width: 100%;
+    margin-left: 40px;
+}
+
+
+#search-song{
+    display: inline-block;
+    margin-left: 32%;
+}
+
+#profile{
+    display: inline-block;
+    margin-left: 32%;
+}
