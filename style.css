@@ -19,7 +19,7 @@ html{
     display: inline-block;
 }
 
-#header-image>img{
+#header-image img{
     height: 100%;
     width: 100%;
     margin-left: 40px;
