@@ -3,15 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Music Player </title>
-    <link rel="shortcut icon" type="image/x-icon" href="Spotify_App_Logo.svg.webp">
+    <title> VYBE </title>
+    <link rel="shortcut icon" type="image/x-icon" href="Minimalist White Music Note Logo.png">
     <link rel="stylesheet" type="text/css" href="style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
 </head>
 <body>
     
-    
+    <header>
+
+        <div id="header">
+
+            <div id="header-image">
+                <img src="Minimalist White Music Note Logo.png">
+            </div>
+
+            <div id="search-song">
+                <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search Song" aria-label="Search"/>
+                <button class="btn-outline theme-success" type="submit">Search</button>
+                </form>
+            </div>
+
+            <div id="profile">
+
+                <ul class="navbar-nav">
+                <li class="nav-item" data-bs-theme="dark">
+
+                <button class="btn-solid theme-secondary" data-bs-toggle="menu" aria-expanded="false">
+                  Profile
+                </button>
+
+                <div class="menu">
+                <a class="menu-item" href="#"> Saved Songs </a>
+                <a class="menu-item" href="#"> Recent Played </a>
+                <a class="menu-item" href="#"> Log out </a>
+                </div>
+
+               </li>
+               </ul>
+            </div>
+
+        </div>
+
+    </header>
 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/136d90403a.js" crossorigin="anonymous"></script>
 </body>
 </html>
