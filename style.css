@@ -50,16 +50,35 @@ html{
 
 #sidebar{
     height: 70vh;
-    width: 15vw;
+    width: 20vw;
     background-color: #28282B;
     border-radius: 10px;
 }
 
 #content{
     height: 70vh;
-    width: 80vw;
+    width: 75vw;
     background-color: #28282B;
     border-radius: 10px;
+}
+
+.aside-heading{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.aside-heading>p{
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 600;
+    display: inline;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#plus-sign{
+    color: white;
+    font-size: 1.2rem;
 }
 
 /* Footer */
