@@ -66,6 +66,7 @@ html{
     padding: 10px;
     display: flex;
     justify-content: space-between;
+    margin-bottom: 50px;
 }
 
 .aside-heading>p{
@@ -79,6 +80,11 @@ html{
 #plus-sign{
     color: white;
     font-size: 1.2rem;
+}
+
+.aside-card{
+    padding: 10px;
+    margin-bottom: 30px;
 }
 
 /* Footer */
